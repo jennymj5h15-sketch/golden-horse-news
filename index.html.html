@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="金馬逐影：華語電影的時代變奏。以互動時間軸與知識挑戰探索金馬獎歷史。">
+<title>金馬逐影｜華語電影的時代變奏</title>
+<style>
+:root{--bg:#111315;--panel:#1b1e21;--ink:#f3f0e9;--muted:#aaa9a3;--gold:#c8a76b;--red:#a94743;--line:#393b3d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans TC","PingFang TC",sans-serif;line-height:1.75}
+a{color:var(--gold)}.wrap{width:min(1100px,92%);margin:auto}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:.76rem;font-weight:700}
+header{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(12,14,16,.96),rgba(12,14,16,.66)),radial-gradient(ellipse at 80% 35%,#55442b 0%,#252321 25%,#111315 65%)}
+header:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 48px,rgba(255,255,255,.025) 49px 50px);pointer-events:none}
+.hero{position:relative;z-index:1;padding:90px 0}.hero h1{font-size:clamp(3rem,8vw,6.7rem);line-height:1.08;letter-spacing:-.06em;margin:20px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:650px;color:#d0cec8;font-size:1.08rem}.meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.82rem;margin-top:35px}.btn{display:inline-block;border:1px solid var(--gold);padding:11px 20px;color:var(--ink);text-decoration:none;margin-top:24px;transition:.2s}.btn:hover{background:var(--gold);color:#111}
+nav{position:sticky;top:0;background:rgba(17,19,21,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}.navin{display:flex;justify-content:space-between;align-items:center;min-height:58px}.brand{font-weight:800;letter-spacing:.08em;color:var(--gold)}nav a{font-size:.82rem;text-decoration:none;margin-left:20px;color:#ddd}
+section{padding:88px 0;border-bottom:1px solid var(--line)}.kicker{color:var(--red);font-weight:800;letter-spacing:.14em;font-size:.78rem}.section-title{font-size:clamp(2rem,4.6vw,3.5rem);line-height:1.2;margin:10px 0 18px;letter-spacing:-.035em}.intro{max-width:760px;color:#c7c5bf;font-size:1.04rem}.leadgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:40px}.quote{border-left:3px solid var(--gold);padding:12px 24px;font-size:1.35rem;line-height:1.5;color:#eee}.fact{background:var(--panel);padding:26px;border:1px solid var(--line)}.fact strong{display:block;color:var(--gold);font-size:2.5rem;line-height:1.2}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}.year{background:var(--panel);border:1px solid var(--line);padding:22px;text-align:left;color:var(--ink);cursor:pointer;min-height:150px;transition:.2s}.year:hover,.year.active{border-color:var(--gold);transform:translateY(-3px);background:#242321}.year b{display:block;font-size:2rem;color:var(--gold);letter-spacing:-.04em}.year span{font-weight:700}.year small{display:block;color:var(--muted);margin-top:8px}
+.detail{margin-top:18px;background:#202326;border:1px solid var(--gold);padding:28px;min-height:190px}.detail h3{font-size:1.5rem;margin:0 0 10px}.detail p{color:#d0cec8;margin:0}.detail .tag{font-size:.72rem;color:var(--gold);letter-spacing:.13em}
+.quiz{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:35px}.qcard{background:var(--panel);border:1px solid var(--line);padding:24px}.qcard h3{font-size:1.1rem;margin:0 0 15px}.options{display:grid;gap:9px}.options button{background:#25292c;border:1px solid #45494c;color:var(--ink);padding:10px 13px;text-align:left;cursor:pointer;font:inherit}.options button:hover{border-color:var(--gold)}.options button.correct{border-color:#65b88a;background:#1d3428}.options button.wrong{border-color:#d27670;background:#3b2424}.feedback{min-height:58px;color:var(--muted);font-size:.9rem;margin-top:12px}.score{margin-top:24px;padding:18px 22px;background:#202326;border-left:3px solid var(--gold);display:flex;justify-content:space-between;align-items:center;gap:15px}.score strong{font-size:1.5rem;color:var(--gold)}.reset{background:transparent;color:var(--gold);border:1px solid var(--gold);padding:8px 13px;cursor:pointer}
+.closing{background:linear-gradient(135deg,#1d1c19,#111315);padding:40px;border:1px solid #55472f;margin-top:32px}.closing blockquote{margin:0;color:var(--gold);font-size:clamp(1.5rem,3vw,2.5rem);line-height:1.35;font-weight:700}
+.sources{font-size:.9rem;color:var(--muted)}.sources li{margin:9px 0}footer{padding:30px 0;color:#777;font-size:.78rem}
+@media(max-width:700px){.leadgrid,.quiz{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,1fr)}nav .links{display:none}section{padding:64px 0}.hero{padding:65px 0}.year{min-height:135px;padding:16px}.score{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap hero">
+<div class="eyebrow">Interactive Journalism · 探索式新聞</div>
+<h1>金馬<span>逐影</span><br>華語電影的時代變奏</h1>
+<p>從一座獎項的誕生與轉變，探索華語電影如何跨越語言、地域與創作形式。點擊時間節點，走進金馬獎的重要轉折。</p>
+<a class="btn" href="#intro">開始探索　↓</a>
+<div class="meta"><span>專題主題｜金馬獎與華語電影發展</span><span>互動內容｜歷史時間軸 × 知識挑戰</span></div>
+</div></header>
+<nav><div class="wrap navin"><div class="brand">金馬逐影 / 01—06</div><div class="links"><a href="#intro">專題導讀</a><a href="#timeline">歷史時間軸</a><a href="#quiz">知識挑戰</a><a href="#sources">資料來源</a></div></div></nav>
+<main>
+<section id="intro"><div class="wrap">
+<div class="kicker">01 / THE CONTEXT</div><h2 class="section-title">一座獎項，映照電影時代</h2>
+<p class="intro">金馬獎創立於1962年。從早期以國語影片為主要獎勵對象，到後來逐步調整參賽資格與獎項類別，金馬獎的制度變化，也留下華語電影產業與創作環境轉變的線索。</p>
+<div class="leadgrid"><div class="quote">「當電影的語言、製作方式與創作地域不斷改變，評選一部電影的舞台，也必須重新思考它的邊界。」</div><div class="fact"><strong>1962—2021</strong><span>六個歷史節點，觀察金馬獎制度與華語電影環境的變化。</span></div></div>
+</div></section>
+<section id="timeline"><div class="wrap">
+<div class="kicker">02 / INTERACTIVE TIMELINE</div><h2 class="section-title">六個節點，看金馬獎如何轉變</h2>
+<p class="intro">選擇下方年份，展開事件內容。從創立、資格調整到獎項增設，追蹤金馬獎如何回應電影環境的變化。</p>
+<div class="timeline" id="timelineButtons">
+<button class="year active" data-index="0"><b>1962</b><span>金馬獎創立</span><small>獎項制度的起點</small></button>
+<button class="year" data-index="1"><b>1996</b><span>參賽資格放寬</span><small>參賽範圍擴大</small></button>
+<button class="year" data-index="2"><b>1997</b><span>競賽定位轉變</span><small>全球華語影片競賽</small></button>
+<button class="year" data-index="3"><b>2007</b><span>資格再次調整</span><small>回應跨國合作趨勢</small></button>
+<button class="year" data-index="4"><b>2010</b><span>最佳新導演獎</span><small>鼓勵新銳創作者</small></button>
+<button class="year" data-index="5"><b>2021</b><span>最佳紀錄短片獎</span><small>紀錄片類別細分</small></button>
+</div>
+<article class="detail" aria-live="polite"><div class="tag" id="detailYear">TIMELINE / 1962</div><h3 id="detailTitle">金馬獎正式創立</h3><p id="detailText">新聞局公布施行「五十一年獎勵國語影片辦法」，正式創設金馬獎，最初共設18項獎。當時的制度以國語影片為主要獎勵對象，反映金馬獎創立初期的政策背景。</p></article>
+</div></section>
+<section id="quiz"><div class="wrap">
+<div class="kicker">03 / KNOWLEDGE CHECK</div><h2 class="section-title">你認識金馬獎的歷史嗎？</h2>
+<p class="intro">完成四道題目，檢視你對金馬獎重要轉折的理解。選擇答案後，系統會立即顯示結果與補充說明。</p>
+<div class="quiz" id="quizGrid"></div>
+<div class="score"><div>你的答題成績　<strong id="score">0 / 4</strong><div id="scoreText" style="color:var(--muted);font-size:.85rem">完成所有題目後查看結果。</div></div><button class="reset" id="reset">重新作答 ↻</button></div>
+</div></section>
+<section><div class="wrap">
+<div class="kicker">04 / THE TAKEAWAY</div><h2 class="section-title">從獎項制度，看見華語電影的多元面貌</h2>
+<p class="intro">從1962年以國語影片為主要獎勵對象，到1990年代逐步放寬參賽資格，再到後來因應跨國合作、新銳導演與紀錄片創作而調整制度，金馬獎的歷史呈現出華語電影環境的變化。</p>
+<div class="closing"><blockquote>電影記錄時代，獎項也映照時代。</blockquote><p>一座獎項無法代表所有電影人的創作，但它的制度變遷，提供了觀察華語電影發展的重要線索。</p></div>
+</div></section>
+<section id="sources"><div class="wrap">
+<div class="kicker">05 / SOURCES & NOTES</div><h2 class="section-title">資料來源與編輯註記</h2>
+<ul class="sources">
+<li>台北金馬影展執行委員會，金馬獎官方網站：<a href="https://www.goldenhorse.org.tw/" target="_blank" rel="noopener">https://www.goldenhorse.org.tw/</a></li>
+<li>金馬獎官方大事紀：請由官方網站「金馬獎」相關頁面進入查閱歷史沿革。</li>
+<li>本專題以官方歷史資料整理年份節點；互動題目與說明文字為專題編輯整理。正式交件前，請逐項核對官方大事紀的原始文字。</li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap">金馬逐影｜華語電影的時代變奏　·　探索式新聞互動專題</div></footer>
+<script>
+const events=[
+{year:"1962",title:"金馬獎正式創立",text:"新聞局公布施行「五十一年獎勵國語影片辦法」，正式創設金馬獎，最初共設18項獎。當時的制度以國語影片為主要獎勵對象，反映金馬獎創立初期的政策背景。"},
+{year:"1996",title:"參賽資格擴大",text:"金馬獎放寬報名資格，以華語為主要發音語言的影片，不限出品國、資金結構或演職員國籍，均可報名，並首度將大陸影片納入參賽範圍。"},
+{year:"1997",title:"定位為全球華語影片競賽",text:"金馬獎正式定位為全球華語影片競賽，象徵競賽範圍不再只以單一地區的國語影片為中心，而是朝向更廣泛的華語電影創作。"},
+{year:"2007",title:"參賽資格再次調整",text:"因應跨國合作趨勢，金馬獎再度放寬報名資格，導演加上半數主創人員為華人的影片即可報名，不再受限於必須以華語為主要發音語言。"},
+{year:"2010",title:"增設最佳新導演獎",text:"金馬獎增設「最佳新導演」獎，鼓勵首度執導劇情長片的新銳導演，也讓觀眾有機會看見更多新世代創作者。"},
+{year:"2021",title:"增設最佳紀錄短片獎",text:"因應紀錄片創作蓬勃、報名量增加，金馬獎增設「最佳紀錄短片」，將紀錄類影片分為長片與短片兩類競賽。"}
+];
+const buttons=[...document.querySelectorAll(".year")];
+function showEvent(i){buttons.forEach((b,j)=>b.classList.toggle("active",i===j));const e=events[i];document.getElementById("detailYear").textContent="TIMELINE / "+e.year;document.getElementById("detailTitle").textContent=e.title;document.getElementById("detailText").textContent=e.text;}
+buttons.forEach(b=>b.addEventListener("click",()=>showEvent(Number(b.dataset.index))));
+const questions=[
+{q:"金馬獎創立於哪一年？",opts:["1958年","1962年","1970年"],a:1,why:"金馬獎於1962年正式創設，最初共設18項獎。"},
+{q:"1996年金馬獎的重要改變是什麼？",opts:["增設最佳新導演","放寬參賽資格","增設最佳紀錄短片"],a:1,why:"1996年參賽資格擴大，並首度將大陸影片納入參賽範圍。"},
+{q:"金馬獎在哪一年定位為「全球華語影片競賽」？",opts:["1990年","1996年","1997年"],a:2,why:"1997年，金馬獎定位為全球華語影片競賽。"},
+{q:"2021年金馬獎增設了哪一個獎項？",opts:["最佳紀錄短片","最佳動畫長片","最佳新導演"],a:0,why:"2021年增設最佳紀錄短片，將紀錄類影片分為長、短片競賽。"}
+];
+let answers={};
+function renderQuiz(){const grid=document.getElementById("quizGrid");grid.innerHTML="";questions.forEach((q,i)=>{const card=document.createElement("article");card.className="qcard";const h=document.createElement("h3");h.textContent=`Q${i+1}｜${q.q}`;card.appendChild(h);const opts=document.createElement("div");opts.className="options";q.opts.forEach((o,j)=>{const b=document.createElement("button");b.textContent=String.fromCharCode(65+j)+". "+o;b.disabled=answers[i]!==undefined;b.addEventListener("click",()=>{answers[i]=j;renderQuiz();});if(answers[i]!==undefined&&j===q.a)b.classList.add("correct");if(answers[i]===j&&j!==q.a)b.classList.add("wrong");opts.appendChild(b);});card.appendChild(opts);const f=document.createElement("div");f.className="feedback";if(answers[i]!==undefined)f.textContent=(answers[i]===q.a?"答對了！":"再記住這個重點：")+q.why;else f.textContent="選擇一個答案，查看解析。";card.appendChild(f);grid.appendChild(card);});const n=Object.keys(answers).length;const score=questions.reduce((s,q,i)=>s+(answers[i]===q.a?1:0),0);document.getElementById("score").textContent=score+" / 4";document.getElementById("scoreText").textContent=n===4?(score===4?"全部答對，太棒了！":`已完成挑戰，答對 ${score} 題。`):`已完成 ${n} / 4 題。`;}
+document.getElementById("reset").addEventListener("click",()=>{answers={};renderQuiz();});renderQuiz();
+</script>
+</body>
+</html>
